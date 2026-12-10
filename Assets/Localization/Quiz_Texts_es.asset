@@ -1,0 +1,1026 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Quiz_Texts_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 5e2146e87f1ad6149bca7eb43e7af06e, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 46784638976
+    m_Localized: "\xBFCu\xE1l es la capital de Francia?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639001
+    m_Localized: "Par\xEDs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639002
+    m_Localized: "Berl\xEDn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639003
+    m_Localized: Roma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639004
+    m_Localized: Madrid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639005
+    m_Localized: "\xBFEn qu\xE9 a\xF1o termin\xF3 la Segunda Guerra Mundial?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639006
+    m_Localized: 1945
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639007
+    m_Localized: 1943
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639008
+    m_Localized: 1947
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639009
+    m_Localized: 1950
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639010
+    m_Localized: "\xBFQui\xE9n escribi\xF3 la obra \xABRomeo y Julieta\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639011
+    m_Localized: William Shakespeare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639012
+    m_Localized: Charles Dickens
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639013
+    m_Localized: Jane Austen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639014
+    m_Localized: Mark Twain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639015
+    m_Localized: "\xBFCu\xE1l es el planeta m\xE1s grande de nuestro sistema solar?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639016
+    m_Localized: "J\xFApiter"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639017
+    m_Localized: Venus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639018
+    m_Localized: Marte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639019
+    m_Localized: Saturno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639020
+    m_Localized: "\xBFCu\xE1l es el s\xEDmbolo qu\xEDmico del oro?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639021
+    m_Localized: Au
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639022
+    m_Localized: Ag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639023
+    m_Localized: Fe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639024
+    m_Localized: Hg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639025
+    m_Localized: "\xBFQu\xE9 famoso cient\xEDfico desarroll\xF3 la teor\xEDa de la
+      relatividad?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639026
+    m_Localized: Albert Einstein
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639027
+    m_Localized: Isaac Newton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639028
+    m_Localized: Galileo Galilei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639029
+    m_Localized: Stephen Hawking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639030
+    m_Localized: "\xBFEn qu\xE9 a\xF1o se hundi\xF3 el Titanic?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639031
+    m_Localized: 1912
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639032
+    m_Localized: 1910
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639033
+    m_Localized: 1915
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639034
+    m_Localized: 1920
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639035
+    m_Localized: "\xBFCu\xE1l es la capital de Jap\xF3n?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639036
+    m_Localized: Tokio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639037
+    m_Localized: "Se\xFAl"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639038
+    m_Localized: "Pek\xEDn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639039
+    m_Localized: Bangkok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639040
+    m_Localized: "\xBFQui\xE9n pint\xF3 la Mona Lisa?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639041
+    m_Localized: Leonardo da Vinci
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639042
+    m_Localized: Vincent van Gogh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639043
+    m_Localized: Pablo Picasso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639044
+    m_Localized: "Miguel \xC1ngel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639045
+    m_Localized: "\xBFCu\xE1l es el oc\xE9ano m\xE1s grande de la Tierra?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639046
+    m_Localized: "Oc\xE9ano Pac\xEDfico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639047
+    m_Localized: "Oc\xE9ano Atl\xE1ntico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639048
+    m_Localized: "Oc\xE9ano \xCDndico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639049
+    m_Localized: "Oc\xE9ano \xC1rtico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639050
+    m_Localized: "\xBFQu\xE9 planeta es conocido como el \xABPlaneta Rojo\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639051
+    m_Localized: Marte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639052
+    m_Localized: Venus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639053
+    m_Localized: "J\xFApiter"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639054
+    m_Localized: Saturno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639055
+    m_Localized: "\xBFQui\xE9n es el autor de la serie de Harry Potter?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639056
+    m_Localized: J.K. Rowling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639057
+    m_Localized: J.R.R. Tolkien
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639058
+    m_Localized: George R.R. Martin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639059
+    m_Localized: Suzanne Collins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639060
+    m_Localized: "\xBFCu\xE1l es la capital de Australia?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639061
+    m_Localized: Canberra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639062
+    m_Localized: "S\xEDdney"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639063
+    m_Localized: Melbourne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639064
+    m_Localized: Brisbane
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639065
+    m_Localized: "\xBFQui\xE9n es el actual presidente de los Estados Unidos?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639066
+    m_Localized: Joe Biden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639067
+    m_Localized: Donald Trump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639068
+    m_Localized: Barack Obama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639069
+    m_Localized: George W. Bush
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639070
+    m_Localized: "\xBFQu\xE9 elemento tiene el s\xEDmbolo qu\xEDmico \xABO\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639071
+    m_Localized: "Ox\xEDgeno"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639072
+    m_Localized: Oro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639073
+    m_Localized: Hierro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639074
+    m_Localized: Plata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639075
+    m_Localized: "\xBFCu\xE1l es la moneda de China?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639076
+    m_Localized: Yuan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639077
+    m_Localized: Yen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639078
+    m_Localized: Won
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639079
+    m_Localized: Ringgit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639080
+    m_Localized: "\xBFQui\xE9n escribi\xF3 la obra \xABHamlet\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639081
+    m_Localized: William Shakespeare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639082
+    m_Localized: Jane Austen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639083
+    m_Localized: Charles Dickens
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639084
+    m_Localized: F. Scott Fitzgerald
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639085
+    m_Localized: "\xBFEn qu\xE9 a\xF1o cay\xF3 el Muro de Berl\xEDn?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639086
+    m_Localized: 1989
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639087
+    m_Localized: 1985
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639088
+    m_Localized: 1991
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639089
+    m_Localized: 1995
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639090
+    m_Localized: "\xBFCu\xE1l es el mam\xEDfero m\xE1s grande del mundo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639091
+    m_Localized: Ballena azul
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639092
+    m_Localized: Elefante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639093
+    m_Localized: Jirafa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639094
+    m_Localized: Gorila
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639095
+    m_Localized: "\xBFQui\xE9n es conocido como el \xABPadre de la inform\xE1tica\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639096
+    m_Localized: Alan Turing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639097
+    m_Localized: Bill Gates
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639098
+    m_Localized: Steve Jobs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639099
+    m_Localized: Charles Babbage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639100
+    m_Localized: "\xBFCu\xE1l es el idioma oficial de Brasil?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639101
+    m_Localized: "Portugu\xE9s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639102
+    m_Localized: "Espa\xF1ol"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639103
+    m_Localized: "Franc\xE9s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639104
+    m_Localized: Italiano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639105
+    m_Localized: "\xBFQui\xE9n pint\xF3 La noche estrellada?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639106
+    m_Localized: Vincent van Gogh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639107
+    m_Localized: Claude Monet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639108
+    m_Localized: Pablo Picasso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639109
+    m_Localized: "Salvador Dal\xED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639110
+    m_Localized: "\xBFEn qu\xE9 pa\xEDs se encuentra la Gran Barrera de Coral?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639111
+    m_Localized: Australia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639112
+    m_Localized: Brasil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639113
+    m_Localized: "M\xE9xico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639114
+    m_Localized: India
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639115
+    m_Localized: "\xBFCu\xE1l es el n\xFAmero primo m\xE1s peque\xF1o?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639116
+    m_Localized: 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639117
+    m_Localized: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639118
+    m_Localized: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639119
+    m_Localized: 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639120
+    m_Localized: "\xBFQu\xE9 planeta es conocido como el \xABPlaneta Azul\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639121
+    m_Localized: Tierra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639122
+    m_Localized: Venus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639123
+    m_Localized: Marte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639124
+    m_Localized: "J\xFApiter"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639125
+    m_Localized: "\xBFCu\xE1l es el s\xEDmbolo qu\xEDmico de la plata?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639126
+    m_Localized: Ag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639127
+    m_Localized: Si
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639128
+    m_Localized: Au
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639129
+    m_Localized: Fe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639130
+    m_Localized: "\xBFQui\xE9n escribi\xF3 la obra \xABMacbeth\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639131
+    m_Localized: William Shakespeare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639132
+    m_Localized: Jane Austen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639133
+    m_Localized: Charles Dickens
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639134
+    m_Localized: F. Scott Fitzgerald
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639135
+    m_Localized: "\xBFEn qu\xE9 a\xF1o declar\xF3 su independencia Estados Unidos?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639136
+    m_Localized: 1776
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639137
+    m_Localized: 1774
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639138
+    m_Localized: 1783
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639139
+    m_Localized: 1800
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639140
+    m_Localized: "\xBFCu\xE1l es el desierto m\xE1s grande del mundo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639141
+    m_Localized: "Ant\xE1rtida"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639142
+    m_Localized: "Desierto del S\xE1hara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639143
+    m_Localized: Desierto de Arabia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639144
+    m_Localized: Desierto de Gobi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639145
+    m_Localized: "\xBFQui\xE9n es el dios griego del mar?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639146
+    m_Localized: "Poseid\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639147
+    m_Localized: Zeus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639148
+    m_Localized: Apolo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639149
+    m_Localized: Hermes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639150
+    m_Localized: "\xBFCu\xE1l es la capital de Canad\xE1?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639151
+    m_Localized: Ottawa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639152
+    m_Localized: Toronto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639153
+    m_Localized: Vancouver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639154
+    m_Localized: Montreal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639155
+    m_Localized: "\xBFQui\xE9n escribi\xF3 la novela \xABMatar a un ruise\xF1or\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639156
+    m_Localized: Harper Lee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639157
+    m_Localized: J.R.R. Tolkien
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639158
+    m_Localized: Jane Austen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639159
+    m_Localized: George Orwell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639160
+    m_Localized: "\xBFCu\xE1l es la ra\xEDz cuadrada de 64?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639161
+    m_Localized: 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639162
+    m_Localized: 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639163
+    m_Localized: 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639164
+    m_Localized: 12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639165
+    m_Localized: "\xBFQu\xE9 planeta es conocido como la \xABEstrella de la ma\xF1ana\xBB
+      o la \xABEstrella de la tarde\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639166
+    m_Localized: Venus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639167
+    m_Localized: Marte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639168
+    m_Localized: "J\xFApiter"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639169
+    m_Localized: Mercurio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639170
+    m_Localized: "\xBFCu\xE1l es el s\xEDmbolo qu\xEDmico del agua?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639171
+    m_Localized: H2O
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639172
+    m_Localized: CO2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639173
+    m_Localized: O2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639174
+    m_Localized: N2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639175
+    m_Localized: "\xBFQui\xE9n pint\xF3 La \xFAltima cena?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639176
+    m_Localized: Leonardo da Vinci
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639177
+    m_Localized: "Miguel \xC1ngel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639178
+    m_Localized: Vincent van Gogh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639179
+    m_Localized: Pablo Picasso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639180
+    m_Localized: "\xBFEn qu\xE9 a\xF1o lleg\xF3 Crist\xF3bal Col\xF3n a Am\xE9rica
+      por primera vez?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639181
+    m_Localized: 1492
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639182
+    m_Localized: 1500
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639183
+    m_Localized: 1607
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639184
+    m_Localized: 1776
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639185
+    m_Localized: "\xBFCu\xE1l es el ave m\xE1s grande del mundo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639186
+    m_Localized: Avestruz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639187
+    m_Localized: "\xC1guila"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639188
+    m_Localized: "Ping\xFCino"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639189
+    m_Localized: "Halc\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639190
+    m_Localized: "\xBFQui\xE9n es el autor de \xABEl gran Gatsby\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639191
+    m_Localized: F. Scott Fitzgerald
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639192
+    m_Localized: Ernest Hemingway
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639193
+    m_Localized: Jane Austen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639194
+    m_Localized: George Orwell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639195
+    m_Localized: "\xBFCu\xE1l es la velocidad de la luz?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639196
+    m_Localized: 300.000 km/s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639197
+    m_Localized: 150.000 km/s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639198
+    m_Localized: 500.000 km/s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639199
+    m_Localized: 10.000 km/s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639200
+    m_Localized: "\xBFQu\xE9 pa\xEDs es conocido como el Pa\xEDs del Sol Naciente?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639201
+    m_Localized: "Jap\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639202
+    m_Localized: China
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639203
+    m_Localized: Corea del Sur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639204
+    m_Localized: Vietnam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639205
+    m_Localized: "\xBFCu\xE1l es la moneda del Reino Unido?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639206
+    m_Localized: Libra esterlina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639207
+    m_Localized: Euro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639208
+    m_Localized: "D\xF3lar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639209
+    m_Localized: Yen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639210
+    m_Localized: "\xBFQui\xE9n es el cantante principal de la banda Queen?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639211
+    m_Localized: Freddie Mercury
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639212
+    m_Localized: John Lennon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639213
+    m_Localized: Mick Jagger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639214
+    m_Localized: David Bowie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639215
+    m_Localized: "\xBFEn qu\xE9 a\xF1o tuvo lugar el primer alunizaje?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639216
+    m_Localized: 1969
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639217
+    m_Localized: 1961
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639218
+    m_Localized: 1975
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639219
+    m_Localized: 1983
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639220
+    m_Localized: "\xBFCu\xE1l es la isla m\xE1s grande del mundo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639221
+    m_Localized: Groenlandia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639222
+    m_Localized: Australia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639223
+    m_Localized: Borneo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639224
+    m_Localized: Madagascar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639225
+    m_Localized: "\xBFQui\xE9n pint\xF3 el techo de la Capilla Sixtina?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639226
+    m_Localized: "Miguel \xC1ngel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639227
+    m_Localized: Leonardo da Vinci
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639228
+    m_Localized: Rafael
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639229
+    m_Localized: Donatello
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639230
+    m_Localized: "\xBFCu\xE1l es la capital de Sud\xE1frica?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639231
+    m_Localized: Pretoria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639232
+    m_Localized: Nairobi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639233
+    m_Localized: Ciudad del Cabo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639234
+    m_Localized: Johannesburgo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639235
+    m_Localized: "\xBFQui\xE9n descubri\xF3 la penicilina?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639236
+    m_Localized: Alexander Fleming
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639237
+    m_Localized: Marie Curie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639238
+    m_Localized: Louis Pasteur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639239
+    m_Localized: Joseph Lister
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639240
+    m_Localized: "\xBFCu\xE1l es la luna m\xE1s grande de J\xFApiter?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639241
+    m_Localized: "Gan\xEDmedes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639242
+    m_Localized: "\xCDo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639243
+    m_Localized: Europa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639244
+    m_Localized: Calisto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639245
+    m_Localized: "\xBFQui\xE9n escribi\xF3 la novela \xAB1984\xBB?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639246
+    m_Localized: George Orwell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639247
+    m_Localized: Aldous Huxley
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639248
+    m_Localized: Ray Bradbury
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46784639249
+    m_Localized: H.G. Wells
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI_Texts Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: UI_Texts
+  m_TableCollectionNameGuidString: 8b62edf264a7a624bb8e4eed51be1893
+  m_Entries:
+  - m_Id: 784042618880
+    m_Key: Menu_Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 916687482880
+    m_Key: Menu_PlayerName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1015631114240
+    m_Key: Menu_PlayerNamePlaceholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1189434683392
+    m_Key: Menu_RoomName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1286352465920
+    m_Key: Menu_RoomPlaceholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1459908571136
+    m_Key: Menu_JoinRoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1541336788992
+    m_Key: Menu_CreateRoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5572050350080
+    m_Key: Menu_StartGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5784546373632
+    m_Key: Menu_OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45557948411904
+    m_Key: Game_Room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45838589292544
+    m_Key: Game_ReadyToStart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46036182953984
+    m_Key: Game_WaitingMaster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46224763056128
+    m_Key: Game_QuestionIndicator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46396691771392
+    m_Key: Game_Intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47005167841280
+    m_Key: Game_NewRound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47160944291840
+    m_Key: Game_NoWinners
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47234713710592
+    m_Key: Game_Winner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47392130134016
+    m_Key: Error_RoomNotFound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47517078450176
+    m_Key: Error_RoomExists
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47609726431232
+    m_Key: Error_Generic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53703664267264
+    m_Key: Player_Default
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56563000995840
+    m_Key: Game_StartNew
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56764403085312
+    m_Key: Game_LeaveSession
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58380648771584
+    m_Key: Game_Score
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1378508593719935000
+  references:
+    version: 2
+    RefIds:
+    - rid: 1378508593719935000
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1794505198139

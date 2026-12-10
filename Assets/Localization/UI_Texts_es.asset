@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Texts_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 8b62edf264a7a624bb8e4eed51be1893, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1378508593719935029
+  m_TableData:
+  - m_Id: 784042618880
+    m_Localized: Concurso Online
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 916687482880
+    m_Localized: Nombre Jugador
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 1015631114240
+    m_Localized: Introduce Nombre Jugador
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 1189434683392
+    m_Localized: Nombre Sala
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 1286352465920
+    m_Localized: Introduce Nombre Sala
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 1459908571136
+    m_Localized: Unirse a Sala
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 1541336788992
+    m_Localized: Crear Sala
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 5572050350080
+    m_Localized: Empezar Juego
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 5784546373632
+    m_Localized: VALE
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 45557948411904
+    m_Localized: 'Sala: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 45838589292544
+    m_Localized: "El juego est\xE1 listo para empezar"
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 46036182953984
+    m_Localized: "Esperando a que el anfitri\xF3n inicie la partida"
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 46224763056128
+    m_Localized: 'Pregunta: {0} / {1}'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 46396691771392
+    m_Localized: 'Selecciona la respuesta correcta
+
+      La partida empieza pronto'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 47005167841280
+    m_Localized: "\xA1Una nueva partida empieza pronto!"
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 47160944291840
+    m_Localized: Sin ganadores
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 47234713710592
+    m_Localized: "\xA1{0} gana!"
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 47392130134016
+    m_Localized: 'Error: La sala no existe'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 47517078450176
+    m_Localized: 'Error: La sala ya existe'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 47609726431232
+    m_Localized: 'Error: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 53703664267264
+    m_Localized: Jugador {0}
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 56563000995840
+    m_Localized: Empezar nuevo juego
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 56764403085312
+    m_Localized: "Abandonar sesi\xF3n"
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  - m_Id: 58380648771584
+    m_Localized: "Puntuaci\xF3n"
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935029
+  references:
+    version: 2
+    RefIds:
+    - rid: 1378508593719935029
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00f014581105000000f0d4de6601000000f054e95301000000f094802b01000000f0d4ef1401000000f05478ec00000000f0d46ed500000000f0948cb600000000f0d4a0b029000000f054496f29000000f0d4d14205000000f0543ec02a000000f05492322a000000f0948a0a2a000000f054a2de29000000f0946e372b000000f014571a2b000000f054b0f52a000000f05483e42a000000f0d4cd1835000000f0147ea033000000f094997133000000f0d4dbd730000000f0d4004d2b0000

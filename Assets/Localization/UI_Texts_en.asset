@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Texts_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 8b62edf264a7a624bb8e4eed51be1893, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1378508593719935028
+  m_TableData:
+  - m_Id: 784042618880
+    m_Localized: Quiz Network
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 916687482880
+    m_Localized: Player Name
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 1015631114240
+    m_Localized: Enter Player Name
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 1189434683392
+    m_Localized: Room Name
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 1286352465920
+    m_Localized: Enter Room Name
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 1459908571136
+    m_Localized: Join Room
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 1541336788992
+    m_Localized: Create Room
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 5572050350080
+    m_Localized: Start Game
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 5784546373632
+    m_Localized: OK
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 45557948411904
+    m_Localized: 'Room: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 45838589292544
+    m_Localized: Game is ready to start
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 46036182953984
+    m_Localized: Waiting for master client to start game
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 46224763056128
+    m_Localized: 'Question: {0} / {1}'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 46396691771392
+    m_Localized: 'Select the correct answer
+
+      Starting game soon'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 47005167841280
+    m_Localized: New Game Starting Soon!
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 47160944291840
+    m_Localized: No Winners
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 47234713710592
+    m_Localized: '{0} Wins!'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 47392130134016
+    m_Localized: 'Error: The room does not exist'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 47517078450176
+    m_Localized: 'Error: The room already exists'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 47609726431232
+    m_Localized: 'Error: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 53703664267264
+    m_Localized: Player {0}
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 56563000995840
+    m_Localized: Start New Game
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 56764403085312
+    m_Localized: Leave Session
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  - m_Id: 58380648771584
+    m_Localized: Score
+    m_Metadata:
+      m_Items:
+      - rid: 1378508593719935028
+  references:
+    version: 2
+    RefIds:
+    - rid: 1378508593719935028
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00f0948cb600000000f0d46ed500000000f05478ec00000000f0d4ef1401000000f094802b01000000f054e95301000000f0d4de6601000000f014581105000000f0d4d14205000000f054496f29000000f0d4a0b029000000f054a2de29000000f0948a0a2a000000f05492322a000000f0543ec02a000000f05483e42a000000f054b0f52a000000f014571a2b000000f0946e372b000000f0d4004d2b000000f0d4dbd730000000f094997133000000f0147ea033000000f0d4cd18350000
